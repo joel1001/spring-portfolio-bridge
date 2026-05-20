@@ -1,32 +1,23 @@
-# Backend — Chat API
+# spring-portfolio-bridge
 
-Spring Boot service for the portfolio AI chat. Deploy separately from the frontend.
-
-**Render:** create a Web Service with **Root Directory** = `backend` (Docker).
-
-## Endpoints
-
-| Method | Path | Description |
-|--------|------|-------------|
-| `GET` | `/api/v1/health` | Health check |
-| `POST` | `/api/v1/chat` | `{ "message": "..." }` → `{ "reply": "..." }` |
-
-## Configuration
-
-| Variable | Default | Purpose |
-|----------|---------|---------|
-| `PORT` | `8088` | HTTP port |
-| `CORS_ALLOWED_ORIGINS` | `*` | Comma-separated frontend origins |
-| `OPENAI_API_KEY` | — | Live OpenAI replies |
-| `OPENAI_MODEL` | `gpt-4o-mini` | Model name |
+Chat API (Spring Boot) for the portfolio frontend.
 
 ## Run locally
 
 ```bash
-cd backend
+cd backend/spring-portfolio-bridge
 mvn spring-boot:run
 ```
 
-Point the frontend at `http://localhost:8088` (`frontend/.env` → `VITE_CHAT_API_URL`).
+Loads `OPENAI_API_KEY` from `backend/.env` (parent folder) or from `.env` in this folder.
 
-See [docs/DESPLIEGUE.md](../docs/DESPLIEGUE.md) for full deploy steps.
+Default URL: http://localhost:8088
+
+## Deploy on Render
+
+| Setting | Value |
+|---------|--------|
+| Root Directory | `backend/spring-portfolio-bridge` |
+| Runtime | Docker |
+
+Environment: `OPENAI_API_KEY`, `CORS_ALLOWED_ORIGINS`, optional `OPENAI_MODEL`.

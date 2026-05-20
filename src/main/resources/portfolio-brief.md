@@ -2,7 +2,7 @@
 
 ## What this site is
 
-Single-page developer portfolio and **UI / design-system showcase**. It is built to demonstrate React patterns, Atomic Design, accessibility-minded components, internationalization, and a small optional **AI chat** that talks about this same portfolio when backed by the `backend/` chat API service.
+Single-page developer portfolio and **UI / design-system showcase**. It is built to demonstrate React patterns, Atomic Design, accessibility-minded components, internationalization, and a small optional **AI chat** that talks about this same portfolio when backed by the `backend/spring-portfolio-bridge/` chat API service.
 
 ## Tech stack (frontend)
 
@@ -31,7 +31,7 @@ Single-page developer portfolio and **UI / design-system showcase**. It is built
 
 ## Backend folder in this repo
 
-- **`backend/`** — Spring Boot chat API, default port **8088**. Run with `mvn spring-boot:run` from that folder; set `OPENAI_API_KEY` for live completions.
+- **`backend/spring-portfolio-bridge/`** — Spring Boot chat API, port **8088**. Run `mvn spring-boot:run` there; set `OPENAI_API_KEY` in `backend/.env` or on Render.
 
 ## Tone for answers
 

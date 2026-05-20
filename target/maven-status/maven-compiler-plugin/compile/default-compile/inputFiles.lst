@@ -1,6 +1,6 @@
-/Users/joelleon/Desktop/personal/portfolio/backend/src/main/java/com/portfolio/chat/ChatController.java
-/Users/joelleon/Desktop/personal/portfolio/backend/src/main/java/com/portfolio/chat/ChatRequest.java
-/Users/joelleon/Desktop/personal/portfolio/backend/src/main/java/com/portfolio/chat/ChatService.java
-/Users/joelleon/Desktop/personal/portfolio/backend/src/main/java/com/portfolio/chat/CorsConfig.java
-/Users/joelleon/Desktop/personal/portfolio/backend/src/main/java/com/portfolio/chat/HealthController.java
-/Users/joelleon/Desktop/personal/portfolio/backend/src/main/java/com/portfolio/chat/SpringPortfolioBridgeApplication.java
+/Users/joelleon/Desktop/personal/portfolio/backend/spring-portfolio-bridge/src/main/java/com/portfolio/chat/ChatController.java
+/Users/joelleon/Desktop/personal/portfolio/backend/spring-portfolio-bridge/src/main/java/com/portfolio/chat/ChatRequest.java
+/Users/joelleon/Desktop/personal/portfolio/backend/spring-portfolio-bridge/src/main/java/com/portfolio/chat/ChatService.java
+/Users/joelleon/Desktop/personal/portfolio/backend/spring-portfolio-bridge/src/main/java/com/portfolio/chat/CorsConfig.java
+/Users/joelleon/Desktop/personal/portfolio/backend/spring-portfolio-bridge/src/main/java/com/portfolio/chat/HealthController.java
+/Users/joelleon/Desktop/personal/portfolio/backend/spring-portfolio-bridge/src/main/java/com/portfolio/chat/SpringPortfolioBridgeApplication.java
