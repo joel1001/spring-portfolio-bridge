@@ -1,0 +1,5 @@
+com/portfolio/chat/ChatRequest.class
+com/portfolio/chat/SpringPortfolioBridgeApplication.class
+com/portfolio/chat/ChatService.class
+com/portfolio/chat/CorsConfig.class
+com/portfolio/chat/ChatController.class

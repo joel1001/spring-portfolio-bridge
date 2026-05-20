@@ -1,0 +1,16 @@
+# Render Blueprint (free tier): https://render.com/docs/blueprint-spec
+# Import this file when creating a new Blueprint, or create a Web Service manually from this folder.
+services:
+  - type: web
+    name: portfolio-chat-api
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: CORS_ALLOWED_ORIGINS
+        sync: false
